@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Agilent34410A.Demo</RootNamespace>
+    <AssemblyName>Agilent34410A.Demo</AssemblyName>
+    <Description>Agilent/Keysight 34410A DMM GPIB demo via Keysight VISA.NET</Description>
+  </PropertyGroup>
+
+  <!--
+    KeysightTechnologies.Visa pulls in IviFoundation.Visa.
+    Requires Keysight IO Libraries Suite 2025 Update 1+ installed on Windows.
+  -->
+  <ItemGroup>
+    <PackageReference Include="KeysightTechnologies.Visa" Version="18.6.6" />
+  </ItemGroup>
+
+</Project>
